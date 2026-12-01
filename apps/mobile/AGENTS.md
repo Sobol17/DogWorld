@@ -1,5 +1,7 @@
 # DogWorld mobile
 
+The Expo bootstrap is available for future native work. Resume native screens and store releases when the owner reopens this track after the [Telegram Mini App pilot](../../.scratch/telegram-mini-app/spec.md).
+
 Apply the [root instructions](../../AGENTS.md). Before editing, select the contract and check in the [reading map](docs/tech/README.md). Apply the matching [guardrails](.agents/guardrails.md) throughout design, implementation, and review.
 
 ## Architecture
