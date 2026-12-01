@@ -1,5 +1,7 @@
 # DogWorld management web
 
+This area belongs to shelter operators. For the visitor-facing pilot, use the [Telegram Mini App instructions](../mini-app/AGENTS.md).
+
 Apply the [root instructions](../../AGENTS.md) and [client and environment contracts](../../tech.md#7-клиенты).
 
 - Use Next.js App Router under `src/app/`. Keep feature logic under `src/features/`.

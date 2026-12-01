@@ -2,10 +2,13 @@
 
 Start with [PROJECT_MAP.md](PROJECT_MAP.md). Before editing, read the task, [workflow](docs/agents/workflow.md), [guardrails](.agents/guardrails.md), and the affected contracts in [tech.md](tech.md).
 
+Build the first visitor-facing experience as the [Telegram Mini App pilot](.scratch/telegram-mini-app/spec.md). React Native screens, the 13 native tickets and store releases are deferred until the owner reviews the pilot and resumes native development.
+
 ## Scoped instructions
 
 | Area | Read before editing |
 |---|---|
+| `apps/mini-app/**` | [Visitor-facing Telegram Mini App instructions](apps/mini-app/AGENTS.md) |
 | `apps/mobile/**` | [Mobile instructions](apps/mobile/AGENTS.md) and their matching path rules |
 | `apps/web/**` | [Management web instructions](apps/web/AGENTS.md) |
 | `apps/api/**` | [API instructions](apps/api/AGENTS.md) |
